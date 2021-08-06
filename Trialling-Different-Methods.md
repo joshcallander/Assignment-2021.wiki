@@ -1,0 +1,31 @@
+# Trialling Different Methods
+
+During the process of making the game, I made some significant changes to the layout and core functionality of the game. Some of the significant changes made include:
+
+* **Added an opening screen.** I felt that the message box going straight to the game was too much for the end-user, and especially when they have to select the difficulty then the game will get a bit jumbled and confusing. This is why I decided to have an opening screen showing game instructions, username entry and difficulty selection, instead of trying to squish it all onto a small screen, which would negatively affect the end-user. See the before and after screenshots below.
+
+* **Added a progress bar to show the player how far through the level they are on.** Before, the user would have to look at text showing them a score, which can be impractical if the user is playing the game and does not want to lose a life. This progress bar is a good representation of how far the player is through the current level for more visual players or if they want to quickly know how much longer it is until the next level.
+
+* **Added the surfer to be able to move up and down, not just left and right as shown in the tutorial.** One of the changes I made from the tutorial is allowing the player to move the surfer up and down, not just right and left. This is because it helps the player dodge the sharks for first-time players and will encourage them to play the game more in the future because they can get a higher score than if they were to not be able to move the surfer up and down. This is a good feature for the game and should help the players and make the game more achievable to gain a higher score.
+
+* **Added splash text to show the status of the game.** I also added splash text, which is to show the user the status of the game and what is happening. For example, the splash text will appear for a few seconds telling the user that they have lost a life. This is a better alternative to the user having to look over at the side of the game to realise that they only have one life left. This splash text will make the player play differently as they will realise things like their life count, level count, etc is changing and help make the game for 'fun' for the end-user.
+
+* **Changed the direction that the sharks come onto the panel from.** I originally was going to have the sharks come down from the top of the panel, however, to comply with the assessment criteria and make the game more user-friendly, I have decided to make the sharks appear from the left side of the panel and travel to the right.
+
+* **Edited the background of the panel.** I had originally decided that I would make the panel have an ocean background image, however good quality, copyright images were hard to find and when I did find a good image, the blue sharks did not contrast well with the blue waves, therefore I decided to make the panel background colour white, so that the sharks, bottle and surfer all contrast well, to make the game more functional so the user can see the incoming sharks, despite the game not being as realistic for the end-user. See the before and after screenshots of the game below.
+
+* **Added a game countdown to show when it starts.** Originally, when a difficulty button was pressed, the game would instantly start, however, I believed that it would lead to a diminished user experience, therefore I decided to add a 3-second countdown to give the player warning to get ready because the game is about to start. This change will lead to an increased user experience as they don't lose a life because they were not ready for the game to start. 
+
+[Video of the finished game](https://drive.google.com/file/d/1fxTGD7Q77euMuhicuRb6ILEDV-jBWCNt/view?usp=sharing)
+
+**Opening screen before image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/beforeinstructions.PNG?raw=true)
+
+**Opening screen after image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/afterinstructions.PNG?raw=true)
+
+**Background of the panel before image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/beforebackground.PNG?raw=true)
+
+**Background of the panel after image:**
+![](https://github.com/josh025/Computer-Science-Programming-Internal/blob/master/photos/afterbackground.PNG?raw=true)
