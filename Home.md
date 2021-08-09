@@ -6,4 +6,4 @@
 * Section Two - Game Layout - Planning layout ideas and designing the game to suit the end-user target demographic.
 * Section Three - Notes & Planning - Planning and notes for the game.
 * Section Four - Relevant Implications.
-* Section Five - Significant Changes & Trialing - Includes significant changes what I changed and why as well as exploring different ways of executing the games functions.
+* Section Five - Significant Changes & Trialing Different Methods - Includes significant changes what I changed and why as well as exploring different ways of executing the functions of the game.
