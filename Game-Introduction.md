@@ -32,4 +32,4 @@ With Monopoly, I would somehow need to incorporate a system of allowing multiple
 
 # Decided game:
 
-The game that I have decided to make for my internal is the dodge game, this is because of the potential for the game with all the added extra features. The game will be based around dodging sharks using a surfer and will have added features such as a mystery bottle, which contains a secret advantage/ disadvantage. This game is designed to be a fun game for children aged 5-12, which is the specific target market for my game. I personally would have enjoyed playing while I was within the age range of my game. 
+The game that I have decided to make for my internal is Monopoly, this is because of the potential for the game. This game is designed to be a fun game for all ages, making it appealing to a large demographic.
