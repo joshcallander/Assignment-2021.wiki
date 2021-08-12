@@ -3,10 +3,10 @@
 
 **Legal/ Intelectual Property -** All images in the game are royalty-free. I used the tools function in Google Images then selected the labelled for reuse in the usage rights section. All code has been handwritten by me or has been copied and pasted from my own work. All text has been written by me and the ideas/ concepts for the game have been drawn from other games as inspiration, then adapted and improved to suit my game.
 
-Cultural - I have decided to incoporate use of Te Reo Māori into my game. It is important that society incoporates some use to make users who identify as Māori feel their language is included in the game
+Cultural - I have decided to incorporate the use of Te Reo Māori into my game. It is important that society incorporates some use to make users who identify as Māori feel their language is included in the game
 
 
-**Privacy -** I have considered privacy for the game. It does not store any of the player's details including the username, score/ level reached, etc. This makes the game safer for all players as their privacy is considered.
+**Privacy -** I have considered privacy for the game. It does not store any of the player's details including the username, score/ level reached, etc. This makes the game safer for all players as their privacy is considered. I have decided to only store high scores to text files.  
 
 
 **End-User, Aesthetics & Functuallity -** The game design has been well thought through in detail to different options on how to make the game simple and easy to use for all players. I sectioned the name/ piece selection, game instructions, and game board into different forms, in order to simplify the user experience. I felt that sectioning these, does not overwhelm the user with all the inputs at once. Especially because the nature of Monopoly means is a very cluttered user interface. I felt that it was a priority to have as little elements on the screen at once and my user feedback supports .
