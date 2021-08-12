@@ -3,9 +3,9 @@
 
 **Legal/ Intelectual Property -** All images in the game are royalty-free. I used the tools function in Google Images then selected the labelled for reuse in the usage rights section. All code has been handwritten by me or has been copied and pasted from my own work. All text has been written by me and the ideas/ concepts for the game have been drawn from other games as inspiration, then adapted and improved to suit my game.
 
-After researching the legal implications involved with recreating something simular to monopoly, if it has original elements then it is fine. 
+After researching the legal implications involved with recreating something similar to Monopoly, if it has original elements then it is fine. 
 
-Cultural - I have decided to incorporate the use of Te Reo Māori into my game. It is important that society incorporates some use to make users who identify as Māori feel their language is included in the game
+**Cultural -** I have decided to incorporate the use of Te Reo Māori into my game. It is important that society incorporates some use to make users who identify as Māori feel their language is included in the game. It is also an important part of New Zealand's culture and history and honouring this is important when creating a game like Monopoly where the properties are themed around New Zealand landmarks.
 
 
 **Privacy -** I have considered privacy for the game. It does not store any of the player's details including the username, score/ level reached, etc. This makes the game safer for all players as their privacy is considered. I have decided to only store high scores to text files.  
