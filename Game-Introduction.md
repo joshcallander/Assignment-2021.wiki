@@ -1,7 +1,3 @@
-I explored potential games such as doing an extension of my previous years game which was blackjack and potentially adding a poker game as well as another minor game such as roulette. 
-
-There is always the option of doing a dodge style game,
-
 # Possible game ideas include:
 
 * Snake/ Corssy Road Game
@@ -22,6 +18,11 @@ I explored several games such as Snake and Crossy Road, which are basic games th
 **Dodge Game:**
 
 There is always the option of doing a dodge style game, however, it is fairly unoriginal as it would incorporate the main key ideas from the tutorial game. I would prefer to do a game that is more custom, so I would have to incorporate several aspects that were not in the tutorial in order to achieve the outcome that I would want. Additionally, I did this game in year 11 and think that like with the casino-style game, I would prefer to do something new that I had not done before. Overall, although this game is probably the most achievable outcome to make, because of the tutorials and additions I could make, it is not an outcome that interests me and I think I could do something different.
+
+
+**Casino Style Game:**
+
+I explored potentially extending my previous years blackjack game and making it into a suite of casino-style games. There are many other games that I enjoy including poker and other card games that I could add. Although I heavily considered this outcome, like with the dodge game it is fairly unoriginal as I have previously made this game.
 
 
 **Monopoly:**
