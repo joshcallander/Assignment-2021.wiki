@@ -2,6 +2,11 @@
 
 During the process of making the game, I made some significant changes to the layout and core functionality of the game. Some of the significant changes made include:
 
+For project management, I decided to use a kanban. This allowed me to divide the project into smaller and more manageable tasks. 
+
+I trialled different methods of the username input error prevention and detection. Previously, I just had validation when the user pushed the start button. After receiving some user feedback on this method, I needed a way to make it more clear that they had made a mistake, potentially as they are typing or as they are focusing off the textbox. I used the colour red, which is the colour most commonly associated with an error, to comply with usability heuristics and consistency and standards. I also added an on key up event for the textbox where users enter their username, so that users are able to immediately identify their mistake and fix it while typing before creating their desired username, and then finding out they are unable to use it because it contains an invalid character such as a number.
+
+
 * **Added an opening screen.** I felt that the message box going straight to the game was too much for the end-user, and especially when they have to select the difficulty then the game will get a bit jumbled and confusing. This is why I decided to have an opening screen showing game instructions, username entry and difficulty selection, instead of trying to squish it all onto a small screen, which would negatively affect the end-user. See the before and after screenshots below.
 
 * **Added a progress bar to show the player how far through the level they are on.** Before, the user would have to look at text showing them a score, which can be impractical if the user is playing the game and does not want to lose a life. This progress bar is a good representation of how far the player is through the current level for more visual players or if they want to quickly know how much longer it is until the next level.
