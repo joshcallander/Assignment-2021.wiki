@@ -2,7 +2,7 @@
 
 During the process of making the game, I made some significant changes to the layout and core functionality of the game. Some of the significant changes made include:
 
-For project management, I decided to use a kanban. This allowed me to divide the project into smaller and more manageable tasks. 
+For project management, I decided to use a kanban. This allowed me to divide the project into smaller and more manageable tasks. I could then group these tasks into the stages of development, To Do, In Progress, Testing Required and Completed. Through this system, I could see what needs doing and manage the timeline of the project. Without this, I would not know what features I have finished working on and what is not done, which especially with a game such as Monopoly where there are many different rules and features, if I forget one, it can be left out.
 
 I trialled different methods of the username input error prevention and detection. Previously, I just had validation when the user pushed the start button. After receiving some user feedback on this method, I needed a way to make it more clear that they had made a mistake, potentially as they are typing or as they are focusing off the textbox. I used the colour red, which is the colour most commonly associated with an error, to comply with usability heuristics and consistency and standards. I also added an on key up event for the textbox where users enter their username, so that users are able to immediately identify their mistake and fix it while typing before creating their desired username, and then finding out they are unable to use it because it contains an invalid character such as a number.
 
