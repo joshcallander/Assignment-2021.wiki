@@ -29,6 +29,10 @@ I explored potentially extending my previous years blackjack game and making it 
 
 With Monopoly, I would somehow need to incorporate a system of allowing multiple players to play the game at once, which means that it could quickly complicate the user interface and harm the user experience if the designing the layout and planning stage of this project was not done correctly. In addition to this, some monopoly games can take several hours to complete, meaning that I would need to implement ways of speeding up the game in order to make the same more swift and lose the end users attention. I feel that it is advanced enough to implement the features (such as the chance cards, jail, community cards and property system) to enable me to explore new programming ideas and create a good user experience, however, not so advanced so that it is not a realistic outcome given the time frame and my experience with c# programming.
 
+In order to meet the increasing difficulty system required for this internal, I explored different methods, including changing the starting balance of players depending on the difficulty that the user selects, however, I ended up deciding to have a player selection method. With this option, the end-user can select the number of players they want to play against. When you are playing against more people, it makes Monopoly more difficult, because other players are competing for the same number of properties. I ended up going with 
+
+In terms of the high scores, I trialled having a scoring system based on the amount of money obtained during the game by each player. The more money, the higher the score, however, when gaging the user feedback on this option and trialling this method several times, the feedback I received was that the system was not the best. In the few rounds that we did, we discovered that the high scores were almost always the same and the winner -- put this in the trialling section
+
 ***
 
 # Decided game:
