@@ -1,5 +1,3 @@
-# Trialling Different Methods
-
 During the process of making the game, I made some significant changes to the layout and core functionality of the game. Some of the significant changes made include:
 
 For project management, I decided to use a kanban. This allowed me to divide the project into smaller and more manageable tasks. I could then group these tasks into the stages of development, To Do, In Progress, Testing Required and Completed. Through this system, I could see what needs doing and manage the timeline of the project. Without this, I would not know what features I have finished working on and what is not done, which especially with a game such as Monopoly where there are many different rules and features, if I forget one, it can be left out.
