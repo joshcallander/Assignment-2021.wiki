@@ -7,9 +7,7 @@ When planning my outcome, I explored several different options on game ideas inc
 
 **Snake/ Crossy Road:**
 
-The snake game would be a good idea, it is a reasonably original game and not many people in the class would be doing it. This would mean that the game would be a little different from other games in the class and would be unique. Making the snake game would be reasonably easy to make and could have lots of extra features that would allow me to get a higher grade in the assessment.
-
-I explored several games such as Snake and Crossy Road, which are basic games that I feel would be a 5 minute game without much long jeverdy and the user would quickly get bored of. With these games, the user could buy different skins depending on their total score and can unlock new skins depending on their high score. This would make provide a fairly logical solution
+I explored several games such as Snake and Crossy Road, which are basic games that I feel would be a 5 minute game without much long jeverdy and the user would quickly get bored of it. With these games, the user could buy different skins depending on their total score and can unlock new skins depending on their high score. This would make provide a fairly logical solution in terms of how to implement requirements such as a high score system and classes.
 
 
 **Dodge Game:**
@@ -29,6 +27,8 @@ With Monopoly, I would somehow need to incorporate a system of allowing multiple
 In order to meet the increasing difficulty system required for this internal, I explored different methods, including changing the starting balance of players depending on the difficulty that the user selects, however, I ended up deciding to have a player selection method. With this option, the end-user can select the number of players they want to play against. When you are playing against more people, it makes Monopoly more difficult, because other players are competing for the same number of properties. I ended up going with 
 
 In terms of the high scores, I trialled having a scoring system based on the amount of money obtained during the game by each player. The more money, the higher the score, however, when gaging the user feedback on this option and trialling this method several times, the feedback I received was that the system was not the best. In the few rounds that we did, we discovered that the high scores were almost always the same and the winner -- put this in the trialling section
+
+**NOTE: THIS NEEDS WORK**
 
 ***
 
