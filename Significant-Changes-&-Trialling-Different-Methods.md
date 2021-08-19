@@ -8,6 +8,4 @@ I trialled different methods of the username input error prevention and detectio
 
 In order to meet the increasing difficulty system required for this internal, I explored different methods, including changing the starting balance of players depending on the difficulty that the user selects, however, I ended up deciding to have a player selection method. With this option, the end-user can select the number of players they want to play against. When you are playing against more people, it makes Monopoly more difficult, because other players are competing for the same number of properties. I ended up going with
 
-In terms of the high scores, I trialled having a scoring system based on the amount of money obtained during the game by each player. The more money, the higher the score, however, when gaging the user feedback on this option and trialling this method several times, the feedback I received was that the system was not the best. In the few rounds that we did, we discovered that the high scores were almost always the same and the winner -- put this in the trialling section
-
-**NEED TO ADD VIDEO**
+In terms of the high scores, I trialled having a scoring system based on the amount of money obtained during the game by each player. The more money, the higher the score, however, when gaging the user feedback on this option and trialling this method several times, the feedback I received was that the system was not the best. In the few rounds that we did, we discovered that the high scores were almost always the same and the winner
