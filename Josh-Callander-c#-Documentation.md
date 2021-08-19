@@ -1,5 +1,3 @@
-# Josh Callander c# Documentation
-
 **Documentation Sections:**
 
 * [Section One](https://github.com/joshcallander/Assignment-2021/wiki/Game-Introduction) - Game Introduction - Includes planning and evaluating game ideas as well as choosing a game idea.
