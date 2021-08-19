@@ -1,12 +1,9 @@
-# Possible game ideas include:
+When planning my outcome, I explored several different options on game ideas including:
 
 * Snake/ Corssy Road Game
 * Dodge Game
 * Monopoly Game
 
-***
-
-# Evaluation of game ideas:
 
 **Snake/ Crossy Road:**
 
