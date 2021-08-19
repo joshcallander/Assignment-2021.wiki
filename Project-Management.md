@@ -9,5 +9,3 @@ This made the Github kanban very useful as I was able to divide the project into
 * Testing Required. This could be for features that have recently been implemented and haven't been thoroughly tested and debugged. Without this section, bugs could have been unknowingly let into the final outcome, leading to a poor user experience if a feature does not work or causes the application to crash. With this, I was able to swiftly identify bugs in my application and efficiently resolve them. If I were to not use a project management board, I would risk losing track of tasks and key bugs and issues and instead, I could add issues to the project management board and come back to it when I am free to.
 
 * Completed. This is for features that have been completed, tested and are bug-free. This way, I know that I have completed these and can better manage the timeline and be more productive with deciding tasks to complete next.
-
-**Should I add examples of these?????**
