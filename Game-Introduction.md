@@ -30,8 +30,6 @@ In terms of the high scores, I trialled having a scoring system based on the amo
 
 **NOTE: THIS NEEDS WORK**
 
-***
-
-# Decided game:
+**Decided Game:**
 
 The game that I have decided to make for my internal is Monopoly, this is because of the potential for the game. This game is designed to be a fun game for all ages, making it appealing to a large demographic.
