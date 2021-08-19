@@ -1,5 +1,3 @@
-# Project Management
-
 A very important part of developing my outcome was an efficient project management system. As well as allowing me to keep track of the progress of the game, it allowed me to document feedback as well as important bugs and issues which arose during the development of the outcome. Due to the nature of a game like Monopoly, which is very complex with the rules and directions on how to play as well as the features such as the jail and chance/ community cards, it was critical that I would be able to plan all these features in the initial ideas and planning phase so that I would not miss anything when actually developing the game.
 
 This made the Github kanban very useful as I was able to divide the project into smaller and more manageable tasks. For the kanban, I used several columns including:
