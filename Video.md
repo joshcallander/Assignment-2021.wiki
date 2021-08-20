@@ -10,4 +10,3 @@ I have created a video of me playing the whole game from beginning to end.
 * Players drawing cards
 * The jail system
 * The pass go system
-* Player going bankrupt and losing the game
